@@ -1,0 +1,8 @@
+# HSTS 1.0 Known Hosts database for GNU Wget.
+# Edit at your own risk.
+# <hostname>	<port>	<incl. subdomains>	<created>	<max-age>
+raw.githubusercontent.com	0	0	1763239250	31536000
+downloads.nordcdn.com	0	1	1763233070	15552000
+account.protonvpn.com	0	1	1763238949	31536000
+www.techspot.com	0	1	1763244225	15552000
+github.com	0	1	1763244047	31536000

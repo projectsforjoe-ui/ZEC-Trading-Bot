@@ -1,0 +1,28 @@
+2025-11-15 21:58:04,122 — protonvpn-cli — DEBUG — cli:89 — ###########################
+2025-11-15 21:58:04,122 — protonvpn-cli — DEBUG — cli:90 — ### NEW PROCESS STARTED ###
+2025-11-15 21:58:04,123 — protonvpn-cli — DEBUG — cli:91 — ###########################
+2025-11-15 21:58:04,123 — protonvpn-cli — DEBUG — cli:92 — ['/usr/local/bin/protonvpn', 'init']
+2025-11-15 21:58:04,123 — protonvpn-cli — DEBUG — cli:93 — USER: root
+2025-11-15 21:58:04,123 — protonvpn-cli — DEBUG — cli:94 — CONFIG_DIR: /root/.pvpn-cli
+2025-11-15 21:58:04,126 — protonvpn-cli — DEBUG — cli:97 — Arguments
+{'--cc': None, '--fastest': False, '--help': False, '--p2p': False, '--random': False, '--sc': False, '--tor': False, '--version': False, '-p': None, '<servername>': None, 'c': False, 'configure': False, 'connect': False, 'd': False, 'disconnect': False, 'examples': False, 'init': True, 'r': False, 'reconnect': False, 'refresh': False, 's': False, 'status': False}
+2025-11-15 21:59:09,593 — protonvpn-cli — DEBUG — init_config_file:180 — pvpn-cli.cfg initialized
+2025-11-15 21:59:09,616 — protonvpn-cli — DEBUG — call_api:38 — Initiating API Call: https://api.protonvpn.ch/vpn/logicals
+2025-11-15 21:59:09,967 — protonvpn-cli — DEBUG — call_api:63 — Bad Return Code: 422
+2025-11-15 21:59:26,327 — protonvpn-cli — DEBUG — cli:89 — ###########################
+2025-11-15 21:59:26,328 — protonvpn-cli — DEBUG — cli:90 — ### NEW PROCESS STARTED ###
+2025-11-15 21:59:26,328 — protonvpn-cli — DEBUG — cli:91 — ###########################
+2025-11-15 21:59:26,328 — protonvpn-cli — DEBUG — cli:92 — ['/usr/local/bin/protonvpn', '--version']
+2025-11-15 21:59:26,328 — protonvpn-cli — DEBUG — cli:93 — USER: root
+2025-11-15 21:59:26,328 — protonvpn-cli — DEBUG — cli:94 — CONFIG_DIR: /root/.pvpn-cli
+2025-11-16 18:29:31,156 — protonvpn-cli — DEBUG — cli:89 — ###########################
+2025-11-16 18:29:31,156 — protonvpn-cli — DEBUG — cli:90 — ### NEW PROCESS STARTED ###
+2025-11-16 18:29:31,156 — protonvpn-cli — DEBUG — cli:91 — ###########################
+2025-11-16 18:29:31,156 — protonvpn-cli — DEBUG — cli:92 — ['/root/trader_env/lib/python3.12/site-packages/protonvpn_cli/__main__.py', 'init']
+2025-11-16 18:29:31,156 — protonvpn-cli — DEBUG — cli:93 — USER: root
+2025-11-16 18:29:31,156 — protonvpn-cli — DEBUG — cli:94 — CONFIG_DIR: /root/.pvpn-cli
+2025-11-16 18:29:31,160 — protonvpn-cli — DEBUG — cli:97 — Arguments
+{'--cc': None, '--fastest': False, '--help': False, '--p2p': False, '--random': False, '--sc': False, '--tor': False, '--version': False, '-p': None, '<servername>': None, 'c': False, 'configure': False, 'connect': False, 'd': False, 'disconnect': False, 'examples': False, 'init': True, 'r': False, 'reconnect': False, 'refresh': False, 's': False, 'status': False}
+2025-11-16 18:31:25,780 — protonvpn-cli — DEBUG — init_config_file:180 — pvpn-cli.cfg initialized
+2025-11-16 18:31:25,802 — protonvpn-cli — DEBUG — call_api:38 — Initiating API Call: https://api.protonvpn.ch/vpn/logicals
+2025-11-16 18:31:26,411 — protonvpn-cli — DEBUG — call_api:63 — Bad Return Code: 422

@@ -1,0 +1,27 @@
+Add these lines after imports:
+
+status_file = 'dashboard_status.json'
+stats = {'total_trades': 0, 'buys': 0, 'sells': 0, 'total_pnl': 0, 'wins': 0, 'losses': 0}
+
+def update_dashboard(current_price):
+    data = {
+        'total_trades': stats['total_trades'],
+        'buys': stats['buys'],
+        'sells': stats['sells'],
+        'total_pnl': stats['total_pnl'],
+        'wins': stats['wins'],
+        'losses': stats['losses'],
+        'open_position': None
+    }
+    if active_trade:
+        pnl = (current_price - active_trade['entry']) if active_trade['type'] == 'LONG' else (active_trade['entry'] - current_price)
+        data['open_position'] = {
+            'type': active_trade['type'],
+            'entry': active_trade['entry'],
+            'current_price': current_price,
+            'live_pnl': pnl,
+            'stop_loss': active_trade['stop_loss'],
+            'take_profit': active_trade['take_profit']
+        }
+    with open(status_file, 'w') as f:
+        json.dump(data, f)
